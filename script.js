@@ -1,4 +1,4 @@
-const DIFY_API_KEY = "app-HMKUXRMZtdTrrdouf0dufHz4";
+const DIFY_API_KEY = "app-v6IpUeBWcw8HQRfZBkVXkbnf";
 const DIFY_API_URL = "https://dify.ai";
 let rawResultText = "";
 
