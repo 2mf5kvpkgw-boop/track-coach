@@ -81,4 +81,3 @@ function copyResult() {
   if (!rawResultText) return;
   navigator.clipboard.writeText(rawResultText).then(() => alert("コピーしました！"));
 }
-
